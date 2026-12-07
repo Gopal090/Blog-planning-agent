@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# generated blogs (keep the folder)
+blogs/*
+!blogs/.gitkeep
